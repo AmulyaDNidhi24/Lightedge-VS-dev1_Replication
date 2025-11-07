@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="SFDC_Target_Dev1"
+  DTS:DTSID="{E52D07A7-F317-461A-9B4A-67AC0B7C7927}"
+  DTS:CreationName="SFORCE">
+  <DTS:ObjectData>
+    <ConnectionManager
+      ConnectionString="ServerUser=amulya.nidhi@astraliscrm.com.lightedge.datadev1;ServerTimeout=60;ServerUrl=https://test.salesforce.com/services/Soap/u/54.0;RetainSameConnection=True;OrganizationId=;PortalId=;AllowDuplicatesSave=False;AllowFieldTruncation=False;CommitAllOrNone=False;AssignmentRule=;ProxyHost=;ProxyPort=0;ProxyUser=;Retry=0;RetryPause=30;RetryError=;"
+      ConnectByProxy="False">
+      <ServerPassword
+        Sensitive="1" xmlns="www.microsoft.com/SqlServer/Dts">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAk3CJBv4krka5N1yULOhH9wAAAAACAAAAAAADZgAAwAAAABAAAAAy78i+cgZp/BFAyjwQlr0YAAAAAASAAACgAAAAEAAAANJMMjdUl4V8yTELca8DujpoAAAANF75w8XRiniaq9qvrd3jq1IgPNXDDU7z0+4grcGSDyYja+mxpE1y9d1lXWVulSDtD4i+Q2szdRWmFwlvDRZf7Lh9fccuuw98BebtxgfZeNtgZBFJVDLpbbJS1SCpj6cYfOxH3g4mVnwUAAAAENx56PKtJyQt+9JSCeJ4jwxv8Zo=</ServerPassword>
+    </ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

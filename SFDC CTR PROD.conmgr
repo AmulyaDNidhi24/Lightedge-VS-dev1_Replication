@@ -1,0 +1,14 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="SFDC CTR PROD"
+  DTS:DTSID="{9F24BB56-A030-45DE-8680-8DE397EEA931}"
+  DTS:CreationName="SFORCE">
+  <DTS:ObjectData>
+    <ConnectionManager
+      ConnectionString="ServerUser=amulya.nidhi@astraliscrm.com.connectriaprod;ServerTimeout=60;ServerUrl=https://login.salesforce.com/services/Soap/u/54.0;RetainSameConnection=True;OrganizationId=;PortalId=;AllowDuplicatesSave=False;AllowFieldTruncation=False;CommitAllOrNone=False;AssignmentRule=;ProxyHost=;ProxyPort=0;ProxyUser=;Retry=0;RetryPause=30;RetryError=;"
+      ConnectByProxy="False">
+      <ServerPassword
+        Sensitive="1" xmlns="www.microsoft.com/SqlServer/Dts">AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAk3CJBv4krka5N1yULOhH9wAAAAACAAAAAAADZgAAwAAAABAAAAB00j/zrIK1On0zn1NlcWq8AAAAAASAAACgAAAAEAAAAGoThusyPswE4GJiVSk5AeaAAAAA234FA9FGFMPgNtqSTS5y3tDj0t/FT0DX12BFtOY30VFDryQSq8Am8YHFTPw+LFAur7veEUKu64VCahH64F4y/9ZMNF5fGTmCSQdHMvSxV9t1fcVXnrO/yjtTI+q6PTIX/OQ8w33zgEkNySVEJSHl34o96HQsWdeXMjFYfCon9BwUAAAALnmt3imiNhgl/Bg1OVEKKgU6I4E=</ServerPassword>
+    </ConnectionManager>
+  </DTS:ObjectData>
+</DTS:ConnectionManager>

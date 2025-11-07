@@ -1,0 +1,10 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="cdalnastsql01.Connectria"
+  DTS:DTSID="{3A1E974A-CAA0-4B63-9300-85B81C1F358F}"
+  DTS:CreationName="ADO.NET:System.Data.SqlClient.SqlConnection, System.Data, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectionString="Data Source=cdalnastsql01;Initial Catalog=Connectria;Integrated Security=True;TrustServerCertificate=True;Application Name=SSIS-Replication Package-{3A1E974A-CAA0-4B63-9300-85B81C1F358F}cdalnastsql01.Connectria;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
